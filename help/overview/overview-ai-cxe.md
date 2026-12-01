@@ -16,14 +16,14 @@ role_v2:
     internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 3ec1855f07f9e291fc7925059dec0d4a8ba5f3b0
+source-git-commit: 3d7d953c7a214bdfcf8fab3f81bf9fa2502dae55
 workflow-type: tm+mt
-source-wordcount: '561'
+source-wordcount: '576'
 ht-degree: 6%
 ---
 # 關於 CX Enterprise 中的 AI
 
-[!DNL CX Enterprise Coworker]是Adobe在客戶體驗和行銷工作方面的代理團隊成員：您描述目標，而同事會在您的監督下，規劃、執行和驗證整個Adobe應用程式的工作。 Co-worker是建置在CX Enterprise中可用的相同兩種形式的AI上 — **generative AI** （您會直接提示建立內容或取得答案）和&#x200B;**agentic AI** （計畫並執行多步驟工作），它會協調授權應用程式中可用的專業Experience Platform代理程式，而不是取代它們。
+[!DNL CX Enterprise Coworker]是Adobe在客戶體驗和行銷工作方面的代理團隊成員：您描述目標，而同事會在您的監督下，規劃、執行和驗證整個Adobe應用程式的工作。 Co-worker的協調引擎是Adobe Experience Platform Agent Orchestrator的進化，它可搭配授權應用程式中現有的專業Experience Platform代理程式運作，而非加以取代。 Adobe CX Enterprise應用程式以兩種互補方式使用AI：**創作AI** （您直接提示建立內容或獲得答案）和&#x200B;**代理AI** （在您的監督下，代表您規劃並執行多步驟工作）。
 
 下列主題說明目前在CX Enterprise中使用產生式和代理式AI的位置，以及同事、AI Assistant和Experience Platform代理程式的關係。
 
