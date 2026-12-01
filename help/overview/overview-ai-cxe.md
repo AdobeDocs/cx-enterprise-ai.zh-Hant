@@ -16,14 +16,16 @@ role_v2:
     internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b3dc06bee6033c99b8c850e32e0f603be1fb49ed
+source-git-commit: 3ec1855f07f9e291fc7925059dec0d4a8ba5f3b0
 workflow-type: tm+mt
-source-wordcount: '500'
-ht-degree: 5%
+source-wordcount: '561'
+ht-degree: 6%
 ---
 # 關於 CX Enterprise 中的 AI
 
-Adobe CX Enterprise應用程式以兩種互補方式使用AI：**創作AI** （您直接提示建立內容或獲得答案）和&#x200B;**代理AI** （在您的監督下，代表您規劃並執行多步驟工作）。 以下主題廣泛說明各種AI在CX Enterprise中的可用位置。
+[!DNL CX Enterprise Coworker]是Adobe在客戶體驗和行銷工作方面的代理團隊成員：您描述目標，而同事會在您的監督下，規劃、執行和驗證整個Adobe應用程式的工作。 Co-worker是建置在CX Enterprise中可用的相同兩種形式的AI上 — **generative AI** （您會直接提示建立內容或取得答案）和&#x200B;**agentic AI** （計畫並執行多步驟工作），它會協調授權應用程式中可用的專業Experience Platform代理程式，而不是取代它們。
+
+下列主題說明目前在CX Enterprise中使用產生式和代理式AI的位置，以及同事、AI Assistant和Experience Platform代理程式的關係。
 
 ## 本節包含的內容
 
@@ -52,4 +54,4 @@ AI Assistant和Experience Platform代理程式會優先處理隱私權、安全�
 1. 閱讀&#x200B;**AI積分消耗**&#x200B;以瞭解使用量如何轉換成成本，以便您設定財務與採購的期望。
 1. 設定您治理團隊的&#x200B;**代理式人工智慧監視**&#x200B;儀表板許可權，以便從第一天開始就看到採用和使用情況。
 1. 閱讀&#x200B;**Generative AI內容透明度**，瞭解哪些公開內容會自動套用至您的團隊發佈的AI產生內容。
-1. 請與您的Adobe管理員合作以完成&#x200B;**在您開始上述**&#x200B;存取要求之前，然後將使用者引導至CX Enterprise應用程式中的[AI](../home.md)，以取得AI助理、Agent Orchestrator和CX Enterprise Coworker的實作指引。
+1. 請與您的Adobe管理員合作完成上述&#x200B;**在您開始之前**&#x200B;存取需求，然後將使用者引導至CX Enterprise應用程式中的[AI](../home.md)，以取得AI助理、Agent Orchestrator和CX Enterprise [同事](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/home)的實作指引。
