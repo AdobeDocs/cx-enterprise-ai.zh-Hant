@@ -23,7 +23,7 @@ ht-degree: 0%
 >
 >[!DNL Real-Time CDP] MCP Beta將於2027年1月31日結束。 在此日期之後，您將無法再將MCP使用者端連線至Beta伺服器。
 >
->若要繼續使用[!DNL Real-Time CDP]，請使用[AI平台的Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}。
+>若要繼續使用[!DNL Real-Time CDP]，請使用[AI平台的Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/ai-platforms){target="_blank"}。
 >檢閱[!DNL Claude]、[!DNL ChatGPT]或[!DNL Microsoft Copilot]的先決條件和設定指示。
 
 >[!AVAILABILITY]
@@ -87,7 +87,7 @@ Real-Time CDP MCP伺服器是專為&#x200B;**監視與分級**&#x200B;所設計�
 
 [!DNL Real-Time CDP] MCP Beta將於2027年1月31日結束。 這些連線指示適用於已擁有Beta存取權的組織。
 
-若要繼續使用[!DNL Real-Time CDP]，請檢閱[同事先決條件和設定指示](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}。
+若要繼續使用[!DNL Real-Time CDP]，請檢閱[同事先決條件和設定指示](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/ai-platforms){target="_blank"}。
 
 ## 先決條件 {#mcp-prerequisites}
 
@@ -265,7 +265,7 @@ Real-Time CDP MCP伺服器可與任何支援遠端MCP伺服器或自訂聯結器
 
 +++如何取得存取權？
 
-若要繼續使用[!DNL Real-Time CDP]，請使用[AI平台的Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}。 檢閱其先決條件和設定指示。 MCP Beta將於2027年1月31日結束。
+若要繼續使用[!DNL Real-Time CDP]，請使用[AI平台的Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/ai-platforms){target="_blank"}。 檢閱其先決條件和設定指示。 MCP Beta將於2027年1月31日結束。
 +++
 
 +++驗證如何運作？
