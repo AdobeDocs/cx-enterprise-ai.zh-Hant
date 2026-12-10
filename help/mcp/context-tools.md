@@ -2,9 +2,9 @@
 title: CX Coworker Gateway中的工作階段內容工具
 description: 瞭解為所有CX Coworker閘道工具呼叫設定組織、沙箱和資料檢視內容的核心工具。
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '656'
+source-wordcount: '653'
 ht-degree: 0%
 ---
 # Adobe CX Coworker Gateway中的工作階段內容工具 {#mcp-core}
@@ -15,7 +15,7 @@ Adobe CX Coworker Gateway包含一組工作階段內容工具，可建立Adobe�
 
 CX Coworker閘道會定義每個工具呼叫到一個使用中的Adobe組織的範圍。 除此之外，內容需求取決於產品：
 
-- **Experience Platform產品** — [Real-Time CDP](rtcdp-mcp.md)、[Experience Platform](aep-mcp.md)和[Journey Optimizer](ajo-mcp.md)工具會在Experience Platform沙箱中運作。 與`core-set_sandbox`的每個工作階段設定一次沙箱；這三個工作階段都會共用沙箱。
+- **Experience Platform產品** — [!DNL Real-Time CDP]、[Experience Platform](aep-mcp.md)和[Journey Optimizer](ajo-mcp.md)工具會在Experience Platform沙箱中運作。 與`core-set_sandbox`的每個工作階段設定一次沙箱；這三個工作階段都會共用沙箱。
 - **其他產品** — 未在Experience Platform上建置的產品不使用沙箱內容。 例如，[Customer Journey Analytics](cja-mcp.md)工具針對資料檢視進行解析，而[Adobe Analytics](analytics-mcp.md)工具針對報表套裝進行解析。
 
 在工作階段開始時設定一次內容 — 個別產品工具在工作階段中不會切換組織、沙箱或資料檢視。

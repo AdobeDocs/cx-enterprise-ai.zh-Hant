@@ -1,10 +1,10 @@
 ---
 title: Adobe CX Coworker閘道概觀
-description: Adobe CX Coworker閘道是適用於Adobe CX Enterprise的統一MCP，可讓MCP使用者端透過單一連線連線至支援的產品工具。
+description: Adobe CX Coworker閘道是適用於Adobe CX Enterprise的統一MCP，為MCP使用者端提供單一連線到支援的產品工具。
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '469'
+source-wordcount: '451'
 ht-degree: 3%
 ---
 # Adobe CX Coworker閘道 {#mcp-overview}
@@ -38,12 +38,11 @@ CX Coworker Gateway為CX Coworker Gateway產品工具提供受控端點。 與�
 
 | 產品工具 | 透過端點公開的內容 | 可用性 | 文件 |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Real-Time CDP** | 受眾、目的地、來源、身分名稱空間和啟用健康狀態（唯讀） | Beta | [Real-Time CDP工具](rtcdp-mcp.md) |
 | **Experience Platform** | 結構描述、資料集、資料治理、查詢服務、稽核事件、可觀察性量度和沙箱健康狀態檢查評估（唯讀） | Beta | [Experience Platform工具](aep-mcp.md) |
 | **Journey Optimizer** | 行銷活動、歷程和管道設定（唯讀）；內容範本、片段、登陸頁面和內嵌訊息內容（讀取和寫入） | Beta | [Journey Optimizer工具](ajo-mcp.md) |
 | **Customer Journey Analytics** | 資料檢視、維度、量度、報表、區段、日期範圍、專案和對象（讀取和寫入） | 可用 | [Customer Journey Analytics工具](cja-mcp.md) |
 | **Adobe Analytics** | 報表套裝、維度、量度、報表、區段、日期範圍和Workspace專案（可讀取和寫入支援的元件） | 可用 | [Adobe Analytics工具](analytics-mcp.md) |
-| **Workfront** | 專案、任務和核准工作流程的工作管理工具 | 預覽 | [Workfront MCP伺服器](https://experienceleague.adobe.com/zh-hant/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview) |
+| **Workfront** | 專案、任務和核准工作流程的工作管理工具 | 預覽 | [Workfront MCP伺服器](https://experienceleague.adobe.com/en/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview) |
 
 
 >[!NOTE]

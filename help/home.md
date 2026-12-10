@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 4d94fdf16646e0f79084447c53448358b788d461
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
 source-wordcount: '797'
 ht-degree: 4%
@@ -43,12 +43,12 @@ ht-degree: 4%
 
 ## Coworker
 
-Co-worker是AI Assistant的代理程式優先演化，可自動化客戶體驗和行銷工作流程，讓您的團隊可專注於業務目標而非例行執行。 您描述的目標不是一次詢問一個問題。 同事計畫、執行、驗證及傳回已完成的工作以供您核准。 深入瞭解[Adobe for Business](https://business.adobe.com/tw/products/cx-enterprise-coworker.html)。
+Co-worker是AI Assistant的代理程式優先演化，可自動化客戶體驗和行銷工作流程，讓您的團隊可專注於業務目標而非例行執行。 您描述的目標不是一次詢問一個問題。 同事計畫、執行、驗證及傳回已完成的工作以供您核准。 深入瞭解[Adobe for Business](https://business.adobe.com/products/cx-enterprise-coworker.html)。
 
 同事包括：
 
-- **[同事聊天](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/overview)**：探索您的資料、驗證對象和歷程以及完成跨CX Enterprise應用程式的多步驟工作的對話式介面。
-- **[適用於團隊的同事](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/campaigns/overview)**：AI原生應用程式，可將行銷活動簡報、對象建立、內容產生、歷程設計和校訂整合為單一對話體驗。 它使用內建範本、最佳實務和提示性指引，協助小型敏捷團隊快速啟動行銷活動。 深入瞭解[Adobe for Business](https://business.adobe.com/tw/products/cx-enterprise-coworker/teams.html)。
+- **[同事聊天](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview)**：探索您的資料、驗證對象和歷程以及完成跨CX Enterprise應用程式的多步驟工作的對話式介面。
+- **[適用於團隊的同事](https://experienceleague.adobe.com/en/docs/coworker/content/campaigns/overview)**：AI原生應用程式，可將行銷活動簡報、對象建立、內容產生、歷程設計和校訂整合為單一對話體驗。 它使用內建範本、最佳實務和提示性指引，協助小型敏捷團隊快速啟動行銷活動。 深入瞭解[Adobe for Business](https://business.adobe.com/products/cx-enterprise-coworker/teams.html)。
 - **同事專案** （即將推出）：統一的工作區可自動化端對端客戶體驗協調工作流程，協助團隊協調工作、核准及執行，以推動策略到傳遞的結果。 專案的檔案即將推出。
 
 符合資格的客戶正逐步從AI助理和Experience Platform代理程式轉換為同事聊天。
@@ -57,7 +57,7 @@ Co-worker是AI Assistant的代理程式優先演化，可自動化客戶體驗�
 
 - 閱讀[同事試用版](./agents/trial.md)，了解試用資格、AI信用使用情況，以及如何取得存取權。
 - 如需所有同事的內容，請參閱[同事說明首頁](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/home)。
-- 如需沙箱到沙箱物件復寫，請參閱[沙箱工具代理程式技能](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/sandbox-tooling/sandbox-tooling)。
+- 如需沙箱到沙箱物件復寫，請參閱[沙箱工具代理程式技能](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/sandbox-tooling/sandbox-tooling)。
 
 ## AI 助理
 
@@ -87,13 +87,12 @@ Co-worker是AI Assistant的代理程式優先演化，可自動化客戶體驗�
 
 [Adobe CX Coworker Gateway](./mcp/overview.md) is the unified Model Context Protocol (MCP) endpoint for CX Enterprise. It gives MCP-compatible clients, such as [!DNL Claude], [!DNL ChatGPT], and [!DNL Cursor], a single governed connection to the product tools your organization is entitled to use:
 
-- [Real-Time CDP tools](./mcp/rtcdp-mcp.md)
 - [Experience Platform tools](./mcp/aep-mcp.md)
 - [Journey Optimizer tools](./mcp/ajo-mcp.md)
 - [Customer Journey Analytics tools](./mcp/cja-mcp.md)
 - [Adobe Analytics tools](./mcp/analytics-mcp.md)
-- [!DNL Workfront] tools, documented in the [Workfront MCP server guide](https://experienceleague.adobe.com/zh-hant/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview)
-- [!DNL Target] tools, documented in the [Target MCP server guide](https://experienceleague.adobe.com/zh-hant/docs/target/using/mcp/target-mcp)
+- [!DNL Workfront] tools, documented in the [Workfront MCP server guide](https://experienceleague.adobe.com/en/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview)
+- [!DNL Target] tools, documented in the [Target MCP server guide](https://experienceleague.adobe.com/en/docs/target/using/mcp/target-mcp)
 
 New to CX Coworker Gateway? See [Access CX Coworker Gateway tools](./mcp/access.md) and [Install CX Coworker Gateway](./mcp/install.md) to get connected. Once connected, use the [session context tools](./mcp/context-tools.md) to set the active organization, sandbox, and data view before calling product tools.
 

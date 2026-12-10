@@ -2,10 +2,10 @@
 title: CX Coworker Gateway中的Customer Journey Analytics工具
 description: 透過Adobe CX Coworker Gateway瞭解哪些Adobe Customer Journey Analytics工具可用。
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '673'
-ht-degree: 3%
+source-wordcount: '670'
+ht-degree: 4%
 ---
 
 # Adobe CX Coworker Gateway中的Customer Journey Analytics工具 {#cja-mcp}
@@ -28,7 +28,7 @@ Customer Journey Analytics工具支援從MCP使用者端控管的分析工作流
 
 >[!IMPORTANT]
 >
->不同於唯讀[Real-Time CDP](rtcdp-mcp.md)、[Experience Platform](aep-mcp.md)和[Journey Optimizer](ajo-mcp.md)產品工具，Customer Journey Analytics工具包含寫入作業。 他們可以建立和更新區段、計算量度、日期範圍、專案和對象。 在依賴變更之前，請先檢閱及驗證所有MCP啟動的變更。
+>不同於唯讀[!DNL Real-Time CDP]、[Experience Platform](aep-mcp.md)和[Journey Optimizer](ajo-mcp.md)產品工具，Customer Journey Analytics工具包含寫入作業。 他們可以建立和更新區段、計算量度、日期範圍、專案和對象。 在依賴變更之前，請先檢閱及驗證所有MCP啟動的變更。
 
 ## 可用的工具 {#mcp-tools}
 
@@ -83,11 +83,11 @@ Customer Journey Analytics工具支援從MCP使用者端控管的分析工作流
 
 **概觀**
 
->[!VIDEO](https://video.tv.adobe.com/v/3486325/?captions=chi_hant&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3486313/?learn=on&enablevpops)
 
 **正在執行動作**
 
->[!VIDEO](https://video.tv.adobe.com/v/3486336/?captions=chi_hant&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3486314/?learn=on&enablevpops)
 
 ## 詳細資訊 {#mcp-more}
 
