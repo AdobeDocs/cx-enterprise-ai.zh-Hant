@@ -8,22 +8,27 @@ badge: label="Beta" type="Informative"
 role: User, Developer
 level: Beginner, Intermediate
 hide: true
-hidefromtoc: true
+hidefromtoc: yes
 index: false
-source-git-commit: 30f4d593bdec8cb45d10c4c49fac3dce16e8ca03
+source-git-commit: 34af113a5405888db1aa17642cc3771dc3faed90
 workflow-type: tm+mt
-source-wordcount: '2634'
+source-wordcount: '2288'
 ht-degree: 0%
-
 ---
-
 # Real-Time CDP MCP (Beta) {#rtcdp-mcp}
 
 您可以使用Adobe Real-Time CDP MCP整合，以純語言提示來查詢對象、目的地和啟動健康情況，而不需要撰寫API呼叫或導覽產品熒幕。 此整合約時為Adobe Real-Time CDP和Adobe Real-Time CDP B2B edition的客戶提供服務，提供對話式方式，從相容於MCP的使用者端檢查支援的Real-Time CDP資料和工作流程。 請閱讀本指南，瞭解整合如何運作、您可以執行什麼操作，以及如何開始使用。
 
+>[!IMPORTANT]
+>
+>[!DNL Real-Time CDP] MCP Beta將於2027年1月31日結束。 在此日期之後，您將無法再將MCP使用者端連線至Beta伺服器。
+>
+>若要繼續使用[!DNL Real-Time CDP]，請使用[AI平台的Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/ai-platforms){target="_blank"}。
+>檢閱[!DNL Claude]、[!DNL ChatGPT]或[!DNL Microsoft Copilot]的先決條件和設定指示。
+
 >[!AVAILABILITY]
 >
->Real-Time CDP MCP位於Beta。 功能和檔案可能會有所變更。 Real-Time CDP MCP伺服器是以&#x200B;**遠端HTTP傳輸伺服器**&#x200B;的分發，使用者可在支援的MCP使用者端和應用程式平台（例如，[!DNL Claude]、[!DNL ChatGPT]、[!DNL Claude Code]、[!DNL Codex]、[!DNL Cursor]或[!DNL VS Code]）中安裝和設定。 驗證是透過&#x200B;**瀏覽器式登入流程**&#x200B;來處理 — 當您的使用者端首次連線到伺服器時，它會開啟您的預設瀏覽器，讓您可以使用您的Adobe憑證登入並授權存取。 請聯絡您的Adobe代表以存取此Beta方案。
+>[!DNL Real-Time CDP] MCP在Beta中一直到2027年1月31日為止。 功能和檔案可能會有所變更。 請僅在您已擁有Beta伺服器的存取權時才使用這些指示。 您透過遠端HTTP傳輸連線，並在瀏覽器中使用Adobe憑證登入。
 
 ## Beta、安全性和法律注意事項 {#mcp-notices}
 
@@ -53,29 +58,6 @@ Real-Time CDP MCP伺服器是&#x200B;**唯讀**&#x200B;監視與分類介面。 
 >
 >目前Beta中的所有工具都是&#x200B;**唯讀**。 不支援寫入操作，包括建立、啟用、更新或刪除對象、目的地或資料流。
 
-Beta版本包含下列18種工具：
-
-| 工具 | 說明 |
-| --- | --- |
-| `search_audiences` | 依名稱、實體型別、生命週期狀態、身分名稱空間或來源列出及查詢對象。 |
-| `preview_audience_membership` | 先預估PQL或SDD區段運算式的大小，再儲存為對象。 |
-| `inspect_audience_evaluation_jobs` | 擷取區段評估工作記錄，以診斷批次對象未重新整理的原因或確認最近的評估歷史記錄。 |
-| `inspect_audience_export_jobs` | 擷取對象匯出工作記錄，以確認匯出已完成或顯示失敗詳細資料。 |
-| `search_destination_connectors` | 列出平台中可用的目的地聯結器型別（例如[!DNL Amazon S3]、[!DNL Google Ads]、[!DNL Salesforce] CRM）。 |
-| `search_destination_accounts` | 列出已驗證的目的地帳戶 — 已設定的目的地聯結器型別例項。 |
-| `search_destination_input_connections` | 擷取目的地流程的Experience Platform端輸入 — 正在匯出的對象或資料集。 |
-| `search_destination_output_connections` | 擷取目的地流程的外部端點 — 目標路徑、檔案格式和傳遞設定。 |
-| `search_destination_flows` | 列出及檢查已設定的目的地啟用流程，包括其狀態、對應及排程。 |
-| `inspect_flow_runs` | 擷取來源和目的地流程的執行歷史記錄 — 狀態、時間、記錄計數和每次執行的失敗詳細資料。 |
-| `search_source_connectors` | 列出平台中可用的來源聯結器型別。 |
-| `search_source_accounts` | 列出已驗證的來源帳戶 — 已設定的來源聯結器型別例項。 |
-| `search_source_input_connections` | 擷取來源流程的資料選取層 — 從帳戶提取的內容。 |
-| `search_source_output_connections` | 擷取來源流程的Experience Platform資料集目的地 — 擷取的資料所在的位置。 |
-| `search_source_flows` | 列出並檢查已設定的來源擷取管道，包括其狀態、對應和排程。 |
-| `search_identity_namespaces` | 列出沙箱中的身分名稱空間定義 — 包括Adobe標準和自訂名稱空間。 |
-| `search_merge_policies` | 列出控制如何從設定檔片段組合即時客戶設定檔的合併原則記錄。 |
-| `search_organizations` | 列出已驗證身分的使用者可存取的Adobe組織。 |
-
 ## 使用案例 {#mcp-use-cases}
 
 Real-Time CDP MCP伺服器是專為&#x200B;**監視與分級**&#x200B;所設計。 因為伺服器會使用ID而非名稱，所以典型的工作流程會從清單開始 — 詢問Claude以顯示可用的專案、選取您想要的專案，然後使用它傳回的ID提出後續問題。
@@ -101,28 +83,18 @@ Real-Time CDP MCP伺服器是專為&#x200B;**監視與分級**&#x200B;所設計�
 | **列出合併原則** | 「列出我的合併原則，並顯示預設值。」 |
 | **尋找您的組織ID** | 「列出我有權存取的Adobe組織。」 |
 
-## 存取與啟用 {#mcp-access}
+## Beta可用性 {#mcp-access}
 
->[!AVAILABILITY]
->
->Real-Time CDP MCP伺服器位於Beta，且未開啟自助註冊。 存取許可權僅限透過邀請，而且您的Adobe組織必須先明確加入允許清單，您才能連線。
+[!DNL Real-Time CDP] MCP Beta將於2027年1月31日結束。 這些連線指示適用於已擁有Beta存取權的組織。
 
-若要要求存取權，請執行下列動作：
-
-1. 請聯絡您的Adobe客戶代表（客戶成功經理、技術客戶經理或客戶主管），並表達您對Real-Time CDP MCP Beta計畫的興趣。
-2. 您的Adobe代表將與產品團隊協調，評估資格並啟用組織ID。
-3. 啟用後，您的Adobe代表將確認存取並提供任何其他入門材料。
-
->[!NOTE]
->
->只有已明確啟用的組織才能連線至Real-Time CDP MCP伺服器。 嘗試在啟用之前連線將會導致驗證錯誤。
+若要繼續使用[!DNL Real-Time CDP]，請檢閱[同事先決條件和設定指示](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/ai-platforms){target="_blank"}。
 
 ## 先決條件 {#mcp-prerequisites}
 
 在將Real-Time CDP MCP伺服器連線至您的MCP使用者端之前，請確定下列事項：
 
 * 您擁有使用中的Real-Time CDP授權。
-* 您的Adobe組織已由Adobe代表為Beta方案啟用（請參閱[存取與啟用](#mcp-access)）。
+* 您已經可以存取[!DNL Real-Time CDP] MCP Beta （請參閱[Beta可用性](#mcp-access)）。
 * 您可以存取支援的MCP使用者端，例如[!DNL Claude]、[!DNL ChatGPT]、[!DNL Claude Code]、[!DNL Codex]、[!DNL Cursor]或[!DNL VS Code]。
 * 您有組織ID以及要查詢的沙箱名稱。
 * 您在Adobe Experience Platform中擁有檢視對象、目的地和流程服務實體的必要許可權。
@@ -195,7 +167,7 @@ https://rtcdp-mcp.adobe.io/mcp
 在[!DNL ChatGPT]中，將Real-Time CDP MCP伺服器新增為&#x200B;**自訂聯結器**：
 
 1. 瀏覽至&#x200B;**設定→聯結器** （或&#x200B;**設定→應用程式和聯結器**，視您的計畫而定）。
-2. 選取&#x200B;**新增聯結器**&#x200B;並輸入`https://rtcdp-mcp.adobe.io/mcp`做為伺服器URL。
+2. Select **新增聯結器**&#x200B;並輸入`https://rtcdp-mcp.adobe.io/mcp`作為伺服器URL。
 3. 儲存聯結器。 根據您的[!DNL ChatGPT]計畫，此步驟可能需要&#x200B;**開發人員模式**&#x200B;或工作區管理員核准。
 4. 聯結器啟用後，在第一次使用出現提示時，請透過Adobe瀏覽器登入進行驗證。
 
@@ -204,8 +176,8 @@ https://rtcdp-mcp.adobe.io/mcp
 在游標中，將Real-Time CDP MCP伺服器新增為遠端MCP伺服器：
 
 1. 開啟MCP **→**&#x200B;設定。
-2. 選取&#x200B;**新增伺服器**&#x200B;並輸入`https://rtcdp-mcp.adobe.io/mcp`做為伺服器URL。
-3. 選取&#x200B;**連線**&#x200B;以觸發瀏覽器式Adobe登入及驗證。
+2. Select **新增伺服器**&#x200B;並輸入`https://rtcdp-mcp.adobe.io/mcp`做為伺服器URL。
+3. Select **連線**&#x200B;以觸發瀏覽器式Adobe登入及驗證。
 
 連線後，Real-Time CDP工具便可在Cursor的「撰寫器」和「代理程式」模式中使用。
 
@@ -229,7 +201,7 @@ claude mcp add --transport http rtcdp https://rtcdp-mcp.adobe.io/mcp
 /mcp
 ```
 
-選取`rtcdp`伺服器並在瀏覽器中完成Adobe登入流程。 如果您已在`claude.ai`中新增伺服器，當兩者登入相同的帳戶時，伺服器可能會自動出現在Claude程式碼中。
+Select `rtcdp`伺服器，並在瀏覽器中完成Adobe登入流程。 如果您已在`claude.ai`中新增伺服器，當兩者登入相同的帳戶時，伺服器可能會自動出現在Claude程式碼中。
 
 #### 法典
 
@@ -265,7 +237,7 @@ url = "https://rtcdp-mcp.adobe.io/mcp"
 * `imsOrgId` — 您的組織ID，已對應至下游Experience Platform API呼叫上的`x-gw-ims-org-id`標題。
 * `sandboxName` — Experience Platform沙箱名稱，已對應至`x-sandbox-name`標頭。
 
-在每個工作階段開始時提供這些資訊。 例如:
+在每個工作階段開始時提供這些資訊。 例如：
 
 > 「針對此工作階段使用組織`1234ABCD@AdobeOrg`和沙箱`prod`。」
 
@@ -293,7 +265,7 @@ Real-Time CDP MCP伺服器可與任何支援遠端MCP伺服器或自訂聯結器
 
 +++如何取得存取權？
 
-只有在Beta期間受邀才能存取。 請聯絡您的Adobe客戶代表（客戶成功經理、技術客戶經理或客戶主管）以要求註冊。 您的Adobe代表將與產品團隊協調，以啟用您的組織。 如需詳細資訊，請參閱[存取與啟用](#mcp-access)。
+若要繼續使用[!DNL Real-Time CDP]，請使用[AI平台的Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/ai-platforms){target="_blank"}。 檢閱其先決條件和設定指示。 MCP Beta將於2027年1月31日結束。
 +++
 
 +++驗證如何運作？
