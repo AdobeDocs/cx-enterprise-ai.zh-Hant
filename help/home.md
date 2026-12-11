@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 4d94fdf16646e0f79084447c53448358b788d461
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
 source-wordcount: '797'
 ht-degree: 4%
@@ -87,7 +87,6 @@ Co-worker是AI Assistant的代理程式優先演化，可自動化客戶體驗�
 
 [Adobe CX Coworker Gateway](./mcp/overview.md) is the unified Model Context Protocol (MCP) endpoint for CX Enterprise. It gives MCP-compatible clients, such as [!DNL Claude], [!DNL ChatGPT], and [!DNL Cursor], a single governed connection to the product tools your organization is entitled to use:
 
-- [Real-Time CDP tools](./mcp/rtcdp-mcp.md)
 - [Experience Platform tools](./mcp/aep-mcp.md)
 - [Journey Optimizer tools](./mcp/ajo-mcp.md)
 - [Customer Journey Analytics tools](./mcp/cja-mcp.md)
